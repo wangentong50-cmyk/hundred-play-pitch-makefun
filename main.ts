@@ -22,3 +22,4 @@ chmodSync("/output/entry.txt", 0o644);
 console.log(`Wrote ${ENTRY.length} chars, ${ENTRY.split(/\s+/).length} words to /output/entry.txt`);
 console.log(ENTRY);
 // Entry written: exactly four lines, UTF-8, inside the 120-word / 800-char cap.
+// Revision: header wording reviewed once more before submission; entry text unchanged.
